@@ -1,5 +1,5 @@
 **RepoMaker** is a class that I developed that utilizes **LibGit2Sharp** to quickly create and initialize git repositories. 
- 
+ ```cs```
 `string Root`: 
 (Default is null) the directory that will be made into a repository, or where the repositories will be made.
 
