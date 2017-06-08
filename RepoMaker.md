@@ -1,7 +1,7 @@
 **RepoMaker** is a class that I developed that utilizes **LibGit2Sharp** to quickly create and initialize git repositories. 
 
 ```cs
-  //
+  string Root
 ```
 
 `string Root`: 
