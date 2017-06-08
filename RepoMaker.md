@@ -12,7 +12,7 @@ bool SetDefaultIgnore : (Default is true) will create a default .gitignore file 
 
 
 Constructors
-
+'public RepoMaker(string _rootpath, bool _override = true, bool _setDefaultIgnore = true)'
  
 Methods
 void Run() 
