@@ -1,5 +1,5 @@
-RepoMaker (Class)
-Public Variables
+RepoMaker is a class that I developed that utilizes LibGit2Sharp to quickly create and initialize git repositories. 
+ 
 string Root : (Default is null) the directory that will be made into a repository, or where the repositories will be made.
 bool IncludeSubs : (Default is false) if true it will create repositories in all folders under the root path.
 bool SingleDirectory : (Default is false) make the root directory into a repository
