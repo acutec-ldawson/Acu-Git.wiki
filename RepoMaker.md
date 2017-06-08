@@ -11,17 +11,17 @@
 `bool SetDefaultIgnore` : (Default is true) will create a default .gitignore file that ignores (.db, .pdf, .doc, .docx, .xls, .xlsx, .tmp)
 
 
-Constructors
+**Constructors:**
 
 `public RepoMaker(string _rootpath, bool _override = true, bool _setDefaultIgnore = true)`
  
-Methods
+**Methods:**
 
 `void Run()`
 
 Description:  Simply executes the  RepoMaker
 
-Example:
+**Example:**
 
 `RepoMaker repomaker = new RepoMaker(path, includeSubs, includeTop,overwrite, defIgnore);
 repomaker.Run();`
