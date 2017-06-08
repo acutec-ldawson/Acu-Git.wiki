@@ -20,7 +20,8 @@ Methods
 `void Run()`
 
 Description:  Simply executes the  RepoMaker
-e.g.
+
+Example:
 
 `RepoMaker repomaker = new RepoMaker(path, includeSubs, includeTop,overwrite, defIgnore);
 repomaker.Run();`
