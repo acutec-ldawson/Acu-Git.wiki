@@ -3,7 +3,8 @@
 
 ```cs
 string Root
-```: 
+```
+: 
 (Default is null) the directory that will be made into a repository, or where the repositories will be made.
 
 `bool IncludeSubs`: 
