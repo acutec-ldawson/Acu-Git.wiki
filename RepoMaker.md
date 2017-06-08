@@ -12,13 +12,12 @@ bool SetDefaultIgnore : (Default is true) will create a default .gitignore file 
 
 
 Constructors
-'public RepoMaker(string _rootpath, bool _override = true, bool _setDefaultIgnore = true)'
+`public RepoMaker(string _rootpath, bool _override = true, bool _setDefaultIgnore = true)`
  
-`Methods`
-`void Run() `
-`Description:  Simply executes the  RepoMaker `
-`e.g.`
+Methods
+`void Run()`
+      Description:  Simply executes the  RepoMaker
+e.g.
 
-``RepoMaker rep`omaker = new RepoMaker(path, includeSubs, includeTop,overwrite, defIgnore);
-repomaker.Run();
-`
+`RepoMaker repomaker = new RepoMaker(path, includeSubs, includeTop,overwrite, defIgnore);
+repomaker.Run();`
