@@ -29,15 +29,21 @@ bool SetDefaultIgnore
 
 **Constructors:**
 
-`public RepoMaker(string _rootpath, bool _override = true, bool _setDefaultIgnore = true)`
+```cs
+public RepoMaker(string _rootpath, bool _override = true, bool _setDefaultIgnore = true)
+```
  
 **Methods:**
 
-`void Run()`
+```cs
+void Run()
+```
 
 Description:  Simply executes the  RepoMaker
 
 **Example:**
 
-`RepoMaker repomaker = new RepoMaker(path, includeSubs, includeTop,overwrite, defIgnore);
-repomaker.Run();`
+```cs
+RepoMaker repomaker = new RepoMaker(path, includeSubs, includeTop,overwrite, defIgnore);
+repomaker.Run();
+```
